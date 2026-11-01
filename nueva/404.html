@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<meta charset="utf-8"/><link href="favicon.ico" rel="icon" sizes="any"/><link href="assets/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/><link href="assets/favicon-48.png" rel="icon" sizes="48x48" type="image/png"/><link href="apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
+<title>Chololoy®</title>
+<meta content="noindex" name="robots"/>
+<a id="home" href="./">Chololoy®</a>
+<script>
+(function(){
+  var path=location.pathname;
+  var m=path.match(/^(.*\/nueva)(?:\/|$)/);var base=m?m[1]:"";
+  var es=new RegExp("^"+base+"/es(/|$)").test(path);
+  try{
+    var s=localStorage.getItem("chololoy-lang");
+    if(s==="es")es=true;
+    else if(s==="en")es=false;
+  }catch(e){}
+  var dest=(es?base+"/es/":base+"/")||"/";
+  var a=document.getElementById("home");
+  if(a)a.setAttribute("href",dest);
+  location.replace(dest);
+})();
+</script>

@@ -53,90 +53,48 @@ content:
           - name: site_header__text8
             label: "Menu"
             type: string
-      - name: "hero"
-        label: "Hero"
+      - name: "cine"
+        label: "Cine"
         type: object
         fields:
-          - name: hero__img1
-            label: "Foto: assets/hero/logo-chef.png"
+          - name: cine__img1
+            label: "Foto: assets/tortilla-hero-desktop.webp"
             type: image
-          - name: hero__img2
-            label: "Foto: assets/hero/logo-ribbon-chololoy-cut.png"
-            type: image
-          - name: hero__text3
-            label: "Chololoy®"
-            type: string
-          - name: hero__text4
+          - name: cine__text2
             label: "Chololoy® Tortilla Soup Base · Since 1990"
             type: string
-          - name: hero__text5
+          - name: cine__text3
             label: "Authentic tortilla soup,"
             type: string
-          - name: hero__text6
+          - name: cine__text4
             label: "ready in minutes."
             type: string
-          - name: hero__text7
+          - name: cine__text5
             label: "One tablespoon of Chololoy® in a cup of hot water …"
             type: text
-          - name: hero__img8
-            label: "Foto: assets/hero/condiments/chile.png"
-            type: image
-          - name: hero__text9
-            label: "Chile"
+          - name: cine__text6
+            label: "Request samples"
             type: string
-          - name: hero__img10
-            label: "Foto: assets/hero/condiments/ajo.png"
-            type: image
-          - name: hero__text11
-            label: "Garlic"
+          - name: cine__text7
+            label: "See how it’s made"
             type: string
-          - name: hero__img12
-            label: "Foto: assets/hero/condiments/comino.png"
-            type: image
-          - name: hero__text13
-            label: "Cumin"
-            type: string
-          - name: hero__img14
-            label: "Foto: assets/hero/condiments/limon.png"
-            type: image
-          - name: hero__text15
-            label: "Citrus"
-            type: string
-          - name: hero__img16
-            label: "Foto: assets/hero/condiments/cilantro.png"
-            type: image
-          - name: hero__text17
-            label: "Herbs"
-            type: string
-          - name: hero__img18
-            label: "Foto: assets/hero/condiments/cuchara.png"
-            type: image
-          - name: hero__text19
-            label: "1 Tbsp"
-            type: string
-          - name: hero__text20
-            label: "Request samples →"
-            type: string
-          - name: hero__text21
-            label: "See how it’s made →"
-            type: string
-          - name: hero__text22
+          - name: cine__text8
             label: "Cases of 12 × 1 lb · 5-case minimum · Hablamos esp…"
             type: string
-          - name: hero__img23
-            label: "Foto: assets/hero/hero-collage-desktop.webp"
-            type: image
-          - name: hero__text24
-            label: "Chololoy® recipe collage: tortilla soup at center,…"
-            type: text
-          - name: hero__text25
-            label: "Since"
+          - name: cine__text9
+            label: "Victor’s Tortilla Soup · 1 tbsp + 1 cup hot water"
             type: string
-          - name: hero__text26
-            label: "1990"
+          - name: cine__text10
+            label: "Pause video"
             type: string
-      - name: "Chololoy\u00ae at a glance"
-        label: "Chololoy\u00ae At A Glance"
+          - name: cine__text11
+            label: "Play video"
+            type: string
+          - name: cine__text12
+            label: "Scroll"
+            type: string
+      - name: "Chololoy® at a glance"
+        label: "Chololoy® At A Glance"
         type: object
         fields:
           - name: chololoy_at_a_glance__text1
@@ -1520,90 +1478,48 @@ content:
           - name: site_header__text8
             label: "Menú"
             type: string
-      - name: "hero"
-        label: "Hero"
+      - name: "cine"
+        label: "Cine"
         type: object
         fields:
-          - name: hero__img1
-            label: "Foto: ../assets/hero/logo-chef.png"
+          - name: cine__img1
+            label: "Foto: ../assets/tortilla-hero-desktop.webp"
             type: image
-          - name: hero__img2
-            label: "Foto: ../assets/hero/logo-ribbon-chololoy-cut.png"
-            type: image
-          - name: hero__text3
-            label: "Chololoy®"
-            type: string
-          - name: hero__text4
+          - name: cine__text2
             label: "Base para Sopa de Tortilla Chololoy® · Desde 1990"
             type: string
-          - name: hero__text5
+          - name: cine__text3
             label: "Auténtica sopa de tortilla,"
             type: string
-          - name: hero__text6
+          - name: cine__text4
             label: "lista en minutos."
             type: string
-          - name: hero__text7
+          - name: cine__text5
             label: "Una cucharada de Chololoy® en una taza de agua cal…"
             type: text
-          - name: hero__img8
-            label: "Foto: ../assets/hero/condiments/chile.png"
-            type: image
-          - name: hero__text9
-            label: "Chile"
+          - name: cine__text6
+            label: "Solicita muestras"
             type: string
-          - name: hero__img10
-            label: "Foto: ../assets/hero/condiments/ajo.png"
-            type: image
-          - name: hero__text11
-            label: "Ajo"
+          - name: cine__text7
+            label: "Mira cómo se prepara"
             type: string
-          - name: hero__img12
-            label: "Foto: ../assets/hero/condiments/comino.png"
-            type: image
-          - name: hero__text13
-            label: "Comino"
-            type: string
-          - name: hero__img14
-            label: "Foto: ../assets/hero/condiments/limon.png"
-            type: image
-          - name: hero__text15
-            label: "Cítrico"
-            type: string
-          - name: hero__img16
-            label: "Foto: ../assets/hero/condiments/cilantro.png"
-            type: image
-          - name: hero__text17
-            label: "Hierbas"
-            type: string
-          - name: hero__img18
-            label: "Foto: ../assets/hero/condiments/cuchara.png"
-            type: image
-          - name: hero__text19
-            label: "1 cda."
-            type: string
-          - name: hero__text20
-            label: "Solicita muestras →"
-            type: string
-          - name: hero__text21
-            label: "Mira cómo se prepara →"
-            type: string
-          - name: hero__text22
+          - name: cine__text8
             label: "Cajas de 12 × 1 lb · Pedido mínimo de 5 cajas · At…"
             type: string
-          - name: hero__img23
-            label: "Foto: ../assets/hero/hero-collage-desktop.webp"
-            type: image
-          - name: hero__text24
-            label: "Collage de recetas Chololoy®: sopa de tortilla al …"
-            type: text
-          - name: hero__text25
-            label: "Desde"
+          - name: cine__text9
+            label: "Sopa de Tortilla de Víctor · 1 cda. + 1 taza de ag…"
             type: string
-          - name: hero__text26
-            label: "1990"
+          - name: cine__text10
+            label: "Pausar video"
             type: string
-      - name: "Chololoy\u00ae de un vistazo"
-        label: "Chololoy\u00ae De Un Vistazo"
+          - name: cine__text11
+            label: "Reproducir video"
+            type: string
+          - name: cine__text12
+            label: "Desplázate"
+            type: string
+      - name: "Chololoy® de un vistazo"
+        label: "Chololoy® De Un Vistazo"
         type: object
         fields:
           - name: chololoy_de_un_vistazo__text1
