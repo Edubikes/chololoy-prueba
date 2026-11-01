@@ -7,7 +7,9 @@
 <script>
 (function(){
   var path=location.pathname;
-  var base=(path==="/chololoy-v2"||path.indexOf("/chololoy-v2/")===0)?"/chololoy-v2":"";
+  var host=location.hostname||"";
+  var seg=(path||"/").split("/")[1]||"";
+  var base=(/\.github\.io$/i.test(host)&&seg)?"/"+seg:"";
   var dest=base+"/es/";
   var a=document.getElementById("home");
   if(a)a.setAttribute("href",dest);

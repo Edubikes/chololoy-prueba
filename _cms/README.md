@@ -4,8 +4,8 @@
 
 ## Cómo entran Kristina y Patrick
 1. Cada uno crea cuenta gratis en https://github.com/signup.
-2. Eduardo los invita al repo `Edubikes/chololoy-v2`: Settings → Collaborators → Add people (rol **Write**).
-3. Entran a https://app.pagescms.org → "Sign in with GitHub" → aceptan dar acceso → eligen `Edubikes/chololoy-v2` (rama `main`).
+2. Eduardo los invita al repo `Edubikes/chololoy-prueba`: Settings → Collaborators → Add people (rol **Write**).
+3. Entran a https://app.pagescms.org → "Sign in with GitHub" → aceptan dar acceso → eligen `Edubikes/chololoy-prueba` (rama `main`). Preview: https://edubikes.github.io/chololoy-prueba/ (sin dominio propio).
 4. Menú izquierdo: **Home – English** o **Inicio – Español**. Cada sección de la página (Hero, Recipe Videos, FAQ…) es un bloque; cambian el texto o suben una foto y le dan **Save**.
 5. Al guardar, GitHub Actions (`.github/workflows/cms-build.yml`) regenera el HTML en ~1 min y GitHub Pages lo publica.
 

@@ -1,6 +1,8 @@
 /* EN / ES language switch: remembers the choice; a flag click always wins.
-   Navigation stays on this deployment (github.io/chololoy-v2 or a root custom domain).
-   Canonical and hreflang <link> tags are not used as destinations. */
+   Navigation stays on this deployment. On *.github.io the site is a project page,
+   so the base is the first path segment (/chololoy-prueba, /chololoy-v2, …).
+   A root custom domain has no project prefix. Canonical and hreflang <link> tags
+   are not used as destinations. */
 (function(){
   var K='chololoy-lang',d=document;
   var cur=/^es/i.test(d.documentElement.lang)?'es':'en';
@@ -8,8 +10,10 @@
   function get(){try{return localStorage.getItem(K)}catch(e){return null}}
   function set(v){try{localStorage.setItem(K,v)}catch(e){}}
   function projectBase(){
-    var p=location.pathname;
-    return (p==='/chololoy-v2'||p.indexOf('/chololoy-v2/')===0)?'/chololoy-v2':'';
+    var host=location.hostname||'';
+    if(!/\.github\.io$/i.test(host)) return '';
+    var seg=(location.pathname||'/').split('/')[1]||'';
+    return seg?'/'+seg:'';
   }
   /* Map a language or in-site URL onto the current host. Relative links stay relative to this page. */
   function onThisSite(raw){
