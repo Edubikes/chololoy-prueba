@@ -58,11 +58,11 @@ p{margin:0 0 1em}
 .lang a:hover{opacity:1}
 .site-header{position:sticky;top:0;z-index:40;background:rgba(255,248,238,.94);backdrop-filter:saturate(1.2) blur(10px);-webkit-backdrop-filter:saturate(1.2) blur(10px);border-bottom:1px solid transparent;transition:border-color .3s,box-shadow .3s}
 .site-header.is-stuck{border-color:var(--line)}
-.site-header .wrap{display:flex;align-items:center;gap:32px;min-height:84px}
+.site-header .wrap{display:flex;align-items:center;gap:24px;min-height:0;padding-top:6px;padding-bottom:6px;padding-left:clamp(12px,2.2vw,36px)}
 .logo{display:block;flex:0 0 auto}
-.logo img{height:46px;width:auto}
-.nav{display:flex;gap:30px;margin-left:auto}
-.nav a{font:500 14.5px/1 var(--font-body);text-decoration:none;position:relative;padding:8px 0}
+.logo img{height:70px;width:auto;display:block}
+.nav{display:flex;align-items:center;gap:26px;margin-left:auto}
+.nav a{font:500 17.5px/1.15 var(--font-body);text-decoration:none;position:relative;padding:8px 0}
 .nav a::after{content:"";position:absolute;left:0;right:0;bottom:2px;height:1px;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
 .nav a:hover::after,.nav a[aria-current="page"]::after{transform:scaleX(1)}
 .site-header .btn{padding:14px 20px;font-size:12.5px}
@@ -386,8 +386,8 @@ p{margin:0 0 1em}
 }
 
 /* responsive */
-@media (max-width:1080px){
-  .nav{gap:20px}.site-header .btn{display:none}
+@media (max-width:1200px){
+  .nav{gap:18px}.site-header .btn{display:none}
   .why__list{grid-column:6/13;grid-template-columns:1fr}
 }
 @media (max-width:900px){
@@ -395,9 +395,9 @@ p{margin:0 0 1em}
   .menu-toggle{display:block}
   .nav{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:0;background:var(--paper);border-bottom:1px solid var(--line);padding:8px var(--gutter) 24px}
   .nav.is-open{display:flex}
-  .nav a{padding:16px 0;border-bottom:1px solid var(--line);font-size:18px}
+  .nav a{padding:16px 0;border-bottom:1px solid var(--line);font-size:20px}
   .nav a::after{display:none}
-  .site-header .wrap{min-height:70px}.logo img{height:38px}
+  .site-header .wrap{min-height:0;padding-top:4px;padding-bottom:4px;padding-left:clamp(10px,3vw,20px)}.logo img{height:52px}
   .topbar .wrap{font-size:10.5px;letter-spacing:.1em}
   .hero__grid{display:block;min-height:0}
   .hero__copy{padding:48px 0 40px}

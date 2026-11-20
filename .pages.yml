@@ -48,7 +48,7 @@ content:
             label: "Contact"
             type: string
           - name: site_header__text7
-            label: "Request samples"
+            label: "Place an order"
             type: string
           - name: site_header__text8
             label: "Menu"
@@ -73,7 +73,7 @@ content:
             label: "One tablespoon of Chololoy® in a cup of hot water …"
             type: text
           - name: cine__text6
-            label: "Request samples"
+            label: "Place an order"
             type: string
           - name: cine__text7
             label: "See how it’s made"
@@ -93,76 +93,12 @@ content:
           - name: cine__text12
             label: "Scroll"
             type: string
-      - name: "Chololoy® at a glance"
-        label: "Chololoy® At A Glance"
-        type: object
-        fields:
-          - name: chololoy_at_a_glance__text1
-            label: "100% natural"
-            type: string
-          - name: chololoy_at_a_glance__text2
-            label: "Since 1990"
-            type: string
-          - name: chololoy_at_a_glance__text3
-            label: "Tortilla soup"
-            type: string
-          - name: chololoy_at_a_glance__text4
-            label: "Rice"
-            type: string
-          - name: chololoy_at_a_glance__text5
-            label: "Seafood"
-            type: string
-          - name: chololoy_at_a_glance__text6
-            label: "Pasta"
-            type: string
-          - name: chololoy_at_a_glance__text7
-            label: "Meats"
-            type: string
-          - name: chololoy_at_a_glance__text8
-            label: "Dips"
-            type: string
-          - name: chololoy_at_a_glance__text9
-            label: "No preservatives"
-            type: string
-          - name: chololoy_at_a_glance__text10
-            label: "Cases of 12 × 1 lb"
-            type: string
-          - name: chololoy_at_a_glance__text11
-            label: "100% natural"
-            type: string
-          - name: chololoy_at_a_glance__text12
-            label: "Since 1990"
-            type: string
-          - name: chololoy_at_a_glance__text13
-            label: "Tortilla soup"
-            type: string
-          - name: chololoy_at_a_glance__text14
-            label: "Rice"
-            type: string
-          - name: chololoy_at_a_glance__text15
-            label: "Seafood"
-            type: string
-          - name: chololoy_at_a_glance__text16
-            label: "Pasta"
-            type: string
-          - name: chololoy_at_a_glance__text17
-            label: "Meats"
-            type: string
-          - name: chololoy_at_a_glance__text18
-            label: "Dips"
-            type: string
-          - name: chololoy_at_a_glance__text19
-            label: "No preservatives"
-            type: string
-          - name: chololoy_at_a_glance__text20
-            label: "Cases of 12 × 1 lb"
-            type: string
       - name: "tortilla-soup"
         label: "Tortilla Soup"
         type: object
         fields:
           - name: tortilla_soup__img1
-            label: "Foto: assets/tortilla-hero-1200.webp"
+            label: "Foto: assets/tortilla-hero-mobile.webp"
             type: image
           - name: tortilla_soup__text2
             label: "A bowl of tortilla soup made with Chololoy®: chick…"
@@ -204,7 +140,7 @@ content:
             label: "4 oz makes 1 gallon of broth. One pound makes 4 ga…"
             type: text
           - name: tortilla_soup__text15
-            label: "Request samples"
+            label: "Place an order"
             type: string
           - name: tortilla_soup__text16
             label: "Full recipe"
@@ -1143,7 +1079,7 @@ content:
             label: "weeks for delivery"
             type: string
           - name: wholesale__text17
-            label: "Request samples"
+            label: "Place an order"
             type: string
           - name: wholesale__text18
             label: "Talk to sales"
@@ -1165,7 +1101,7 @@ content:
             label: "your kitchen first."
             type: string
           - name: samples__text5
-            label: "Samples for restaurants, distributors and stores. …"
+            label: "Orders for restaurants, distributors and stores. Tell…"
             type: text
           - name: samples__text6
             label: "Tell Kristina about your kitchen"
@@ -1177,7 +1113,7 @@ content:
             label: "Kristina replies to you herself"
             type: string
           - name: samples__text9
-            label: "She’ll arrange your samples and delivery. Hablamos…"
+            label: "She’ll arrange your order and delivery. Hablamos español."
             type: string
           - name: samples__text10
             label: "Start cooking"
@@ -1186,7 +1122,7 @@ content:
             label: "Start with Victor’s Tortilla Soup: 1 tbsp in 1 cup…"
             type: string
           - name: samples__text12
-            label: "Request samples"
+            label: "Place an order"
             type: string
           - name: samples__text13
             label: "New recipes now and then."
@@ -1296,7 +1232,7 @@ content:
             label: "in your kitchen."
             type: string
           - name: section__text7
-            label: "Samples, orders or a custom blend: Kristina answer…"
+            label: "Orders or a custom blend: Kristina answers every message…"
             type: text
           - name: section__link8
             label: "Link: mailto:kristina@chololoy.net"
@@ -1311,7 +1247,7 @@ content:
             label: "(503) 703-7720"
             type: string
           - name: section__text12
-            label: "Request samples"
+            label: "Place an order"
             type: string
       - name: "footer"
         label: "Footer"
@@ -1420,7 +1356,7 @@ content:
             label: "CC BY 4.0"
             type: string
           - name: footer__text35
-            label: "Request samples"
+            label: "Place an order"
             type: string
           - name: footer__link36
             label: "Link: tel:+15037037720"
@@ -1473,7 +1409,7 @@ content:
             label: "Contacto"
             type: string
           - name: site_header__text7
-            label: "Solicita muestras"
+            label: "Haz tu pedido"
             type: string
           - name: site_header__text8
             label: "Menú"
@@ -1498,7 +1434,7 @@ content:
             label: "Una cucharada de Chololoy® en una taza de agua cal…"
             type: text
           - name: cine__text6
-            label: "Solicita muestras"
+            label: "Haz tu pedido"
             type: string
           - name: cine__text7
             label: "Mira cómo se prepara"
@@ -1518,76 +1454,12 @@ content:
           - name: cine__text12
             label: "Desplázate"
             type: string
-      - name: "Chololoy® de un vistazo"
-        label: "Chololoy® De Un Vistazo"
-        type: object
-        fields:
-          - name: chololoy_de_un_vistazo__text1
-            label: "100% natural"
-            type: string
-          - name: chololoy_de_un_vistazo__text2
-            label: "Desde 1990"
-            type: string
-          - name: chololoy_de_un_vistazo__text3
-            label: "Sopa de tortilla"
-            type: string
-          - name: chololoy_de_un_vistazo__text4
-            label: "Arroz"
-            type: string
-          - name: chololoy_de_un_vistazo__text5
-            label: "Mariscos"
-            type: string
-          - name: chololoy_de_un_vistazo__text6
-            label: "Pasta"
-            type: string
-          - name: chololoy_de_un_vistazo__text7
-            label: "Carnes"
-            type: string
-          - name: chololoy_de_un_vistazo__text8
-            label: "Dips"
-            type: string
-          - name: chololoy_de_un_vistazo__text9
-            label: "Sin conservadores"
-            type: string
-          - name: chololoy_de_un_vistazo__text10
-            label: "Cajas de 12 × 1 lb"
-            type: string
-          - name: chololoy_de_un_vistazo__text11
-            label: "100% natural"
-            type: string
-          - name: chololoy_de_un_vistazo__text12
-            label: "Desde 1990"
-            type: string
-          - name: chololoy_de_un_vistazo__text13
-            label: "Sopa de tortilla"
-            type: string
-          - name: chololoy_de_un_vistazo__text14
-            label: "Arroz"
-            type: string
-          - name: chololoy_de_un_vistazo__text15
-            label: "Mariscos"
-            type: string
-          - name: chololoy_de_un_vistazo__text16
-            label: "Pasta"
-            type: string
-          - name: chololoy_de_un_vistazo__text17
-            label: "Carnes"
-            type: string
-          - name: chololoy_de_un_vistazo__text18
-            label: "Dips"
-            type: string
-          - name: chololoy_de_un_vistazo__text19
-            label: "Sin conservadores"
-            type: string
-          - name: chololoy_de_un_vistazo__text20
-            label: "Cajas de 12 × 1 lb"
-            type: string
       - name: "tortilla-soup"
         label: "Tortilla Soup"
         type: object
         fields:
           - name: tortilla_soup__img1
-            label: "Foto: ../assets/tortilla-hero-1200.webp"
+            label: "Foto: ../assets/tortilla-hero-mobile.webp"
             type: image
           - name: tortilla_soup__text2
             label: "Un plato de sopa de tortilla hecha con Chololoy®: …"
@@ -1629,7 +1501,7 @@ content:
             label: "4 oz rinden 1 galón de caldo. Una libra rinde 4 ga…"
             type: text
           - name: tortilla_soup__text15
-            label: "Solicita muestras"
+            label: "Haz tu pedido"
             type: string
           - name: tortilla_soup__text16
             label: "Receta completa"
@@ -2568,7 +2440,7 @@ content:
             label: "semanas de entrega"
             type: string
           - name: wholesale__text17
-            label: "Solicita muestras"
+            label: "Haz tu pedido"
             type: string
           - name: wholesale__text18
             label: "Habla con ventas"
@@ -2590,7 +2462,7 @@ content:
             label: "tu cocina primero."
             type: string
           - name: samples__text5
-            label: "Muestras para restaurantes, distribuidores y tiend…"
+            label: "Pedidos para restaurantes, distribuidores y tiendas.…"
             type: text
           - name: samples__text6
             label: "Cuéntale a Kristina de tu cocina"
@@ -2602,7 +2474,7 @@ content:
             label: "Kristina te responde personalmente"
             type: string
           - name: samples__text9
-            label: "Ella coordina tus muestras y el envío. Atendemos e…"
+            label: "Ella coordina tu pedido y el envío. Atendemos en español."
             type: string
           - name: samples__text10
             label: "Empieza a cocinar"
@@ -2611,7 +2483,7 @@ content:
             label: "Empieza con la Sopa de Tortilla de Víctor: 1 cda. …"
             type: text
           - name: samples__text12
-            label: "Solicita muestras"
+            label: "Haz tu pedido"
             type: string
           - name: samples__text13
             label: "Recetas nuevas de vez en cuando."
@@ -2721,7 +2593,7 @@ content:
             label: "en tu cocina."
             type: string
           - name: section__text7
-            label: "Muestras, pedidos o una mezcla especial: Kristina …"
+            label: "Pedidos o una mezcla especial: Kristina responde cada…"
             type: text
           - name: section__link8
             label: "Link: mailto:kristina@chololoy.net"
@@ -2736,7 +2608,7 @@ content:
             label: "(503) 703-7720"
             type: string
           - name: section__text12
-            label: "Solicita muestras"
+            label: "Haz tu pedido"
             type: string
       - name: "footer"
         label: "Footer"
@@ -2845,7 +2717,7 @@ content:
             label: "CC BY 4.0"
             type: string
           - name: footer__text35
-            label: "Solicita muestras"
+            label: "Haz tu pedido"
             type: string
           - name: footer__link36
             label: "Link: tel:+15037037720"

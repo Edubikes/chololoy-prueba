@@ -12,7 +12,7 @@
   "site_header__text4": "Nuestra historia",
   "site_header__text5": "Para chefs y compradores",
   "site_header__text6": "Contacto",
-  "site_header__text7": "Solicita muestras",
+  "site_header__text7": "Haz tu pedido",
   "site_header__text8": "Menú"
  },
  "cine": {
@@ -21,7 +21,7 @@
   "cine__text3": "Auténtica sopa de tortilla,",
   "cine__text4": "lista en minutos.",
   "cine__text5": "Una cucharada de Chololoy® en una taza de agua caliente da un caldo rico y casero. 100% natural, sin conservadores: la receta familiar que los restaurantes mexicanos sirven desde 1990.",
-  "cine__text6": "Solicita muestras",
+  "cine__text6": "Haz tu pedido",
   "cine__text7": "Mira cómo se prepara",
   "cine__text8": "Cajas de 12 × 1 lb · Pedido mínimo de 5 cajas · Atendemos en español",
   "cine__text9": "Sopa de Tortilla de Víctor · 1 cda. + 1 taza de agua caliente",
@@ -52,7 +52,7 @@
   "chololoy_de_un_vistazo__text20": "Cajas de 12 × 1 lb"
  },
  "tortilla-soup": {
-  "tortilla_soup__img1": "../assets/tortilla-hero-1200.webp",
+  "tortilla_soup__img1": "../assets/tortilla-hero-mobile.webp",
   "tortilla_soup__text2": "Un plato de sopa de tortilla hecha con Chololoy®: pollo, aguacate, tiras de tortilla crujientes y queso",
   "tortilla_soup__text3": "01 — Producto estrella",
   "tortilla_soup__text4": "Sopa de Tortilla de Víctor.",
@@ -66,7 +66,7 @@
   "tortilla_soup__text12": "Vierte el caldo caliente sobre el plato justo antes de servir.",
   "tortilla_soup__text13": "Rendimiento:",
   "tortilla_soup__text14": "4 oz rinden 1 galón de caldo. Una libra rinde 4 galones. Agrega 4 lb de pollo para obtener 5 galones de sopa.",
-  "tortilla_soup__text15": "Solicita muestras",
+  "tortilla_soup__text15": "Haz tu pedido",
   "tortilla_soup__text16": "Receta completa"
  },
  "De un vistazo": {
@@ -385,7 +385,7 @@
   "wholesale__text14": "de vida de anaquel · 100% natural, sin conservadores",
   "wholesale__text15": "4–6",
   "wholesale__text16": "semanas de entrega",
-  "wholesale__text17": "Solicita muestras",
+  "wholesale__text17": "Haz tu pedido",
   "wholesale__text18": "Habla con ventas"
  },
  "samples": {
@@ -393,14 +393,14 @@
   "samples__text2": "Para chefs y compradores",
   "samples__text3": "Pruébalo en",
   "samples__text4": "tu cocina primero.",
-  "samples__text5": "Muestras para restaurantes, distribuidores y tiendas. Cuéntale a Kristina un poco de tu cocina.",
+  "samples__text5": "Pedidos para restaurantes, distribuidores y tiendas. Cuéntale a Kristina un poco de tu cocina.",
   "samples__text6": "Cuéntale a Kristina de tu cocina",
   "samples__text7": "Restaurante, distribuidor o tienda, y dónde se encuentran.",
   "samples__text8": "Kristina te responde personalmente",
-  "samples__text9": "Ella coordina tus muestras y el envío. Atendemos en español.",
+  "samples__text9": "Ella coordina tu pedido y el envío. Atendemos en español.",
   "samples__text10": "Empieza a cocinar",
   "samples__text11": "Empieza con la Sopa de Tortilla de Víctor: 1 cda. en 1 taza de agua caliente.",
-  "samples__text12": "Solicita muestras",
+  "samples__text12": "Haz tu pedido",
   "samples__text13": "Recetas nuevas de vez en cuando.",
   "samples__text14": "Recetas de la cocina familiar y noticias de Chololoy®. Sin spam.",
   "samples__text15": "Tu correo",
@@ -438,12 +438,12 @@
   "section__text4": "Compras y preguntas",
   "section__text5": "Pruébalo",
   "section__text6": "en tu cocina.",
-  "section__text7": "Muestras, pedidos o una mezcla especial: Kristina responde cada mensaje personalmente. Atendemos en español.",
+  "section__text7": "Pedidos o una mezcla especial: Kristina responde cada mensaje personalmente. Atendemos en español.",
   "section__link8": "mailto:kristina@chololoy.net",
   "section__text9": "kristina@chololoy.net",
   "section__link10": "tel:5037037720",
   "section__text11": "(503) 703-7720",
-  "section__text12": "Solicita muestras"
+  "section__text12": "Haz tu pedido"
  },
  "footer": {
   "footer__img1": "../assets/logo-banner-700.webp",
@@ -480,7 +480,7 @@
   "footer__text32": "), licencia",
   "footer__link33": "https://creativecommons.org/licenses/by/4.0/",
   "footer__text34": "CC BY 4.0",
-  "footer__text35": "Solicita muestras",
+  "footer__text35": "Haz tu pedido",
   "footer__link36": "tel:+15037037720",
   "footer__text37": "Llamar"
  }

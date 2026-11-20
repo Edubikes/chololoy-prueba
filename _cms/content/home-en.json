@@ -12,7 +12,7 @@
   "site_header__text4": "Our story",
   "site_header__text5": "For chefs & buyers",
   "site_header__text6": "Contact",
-  "site_header__text7": "Request samples",
+  "site_header__text7": "Place an order",
   "site_header__text8": "Menu"
  },
  "cine": {
@@ -21,7 +21,7 @@
   "cine__text3": "Authentic tortilla soup,",
   "cine__text4": "ready in minutes.",
   "cine__text5": "One tablespoon of Chololoy® in a cup of hot water makes a rich, homemade broth. 100% natural, no preservatives — the family recipe Mexican restaurants have been serving since 1990.",
-  "cine__text6": "Request samples",
+  "cine__text6": "Place an order",
   "cine__text7": "See how it’s made",
   "cine__text8": "Cases of 12 × 1 lb · 5-case minimum · Hablamos español",
   "cine__text9": "Victor’s Tortilla Soup · 1 tbsp + 1 cup hot water",
@@ -52,7 +52,7 @@
   "chololoy_at_a_glance__text20": "Cases of 12 × 1 lb"
  },
  "tortilla-soup": {
-  "tortilla_soup__img1": "assets/tortilla-hero-1200.webp",
+  "tortilla_soup__img1": "assets/tortilla-hero-mobile.webp",
   "tortilla_soup__text2": "A bowl of tortilla soup made with Chololoy®: chicken, avocado, crispy tortilla strips and cheese",
   "tortilla_soup__text3": "01 — Signature product",
   "tortilla_soup__text4": "Victor’s Tortilla Soup.",
@@ -66,7 +66,7 @@
   "tortilla_soup__text12": "Pour the hot broth over the bowl right before serving.",
   "tortilla_soup__text13": "Yield:",
   "tortilla_soup__text14": "4 oz makes 1 gallon of broth. One pound makes 4 gallons. Add 4 lb of chicken for 5 gallons of soup.",
-  "tortilla_soup__text15": "Request samples",
+  "tortilla_soup__text15": "Place an order",
   "tortilla_soup__text16": "Full recipe"
  },
  "At a glance": {
@@ -385,7 +385,7 @@
   "wholesale__text14": "shelf life · 100% natural, no preservatives",
   "wholesale__text15": "4–6",
   "wholesale__text16": "weeks for delivery",
-  "wholesale__text17": "Request samples",
+  "wholesale__text17": "Place an order",
   "wholesale__text18": "Talk to sales"
  },
  "samples": {
@@ -393,14 +393,14 @@
   "samples__text2": "For chefs & buyers",
   "samples__text3": "Try it in",
   "samples__text4": "your kitchen first.",
-  "samples__text5": "Samples for restaurants, distributors and stores. Tell Kristina a bit about your kitchen.",
+  "samples__text5": "Orders for restaurants, distributors and stores. Tell Kristina a bit about your kitchen.",
   "samples__text6": "Tell Kristina about your kitchen",
   "samples__text7": "Restaurant, distributor or store, and where you’re located.",
   "samples__text8": "Kristina replies to you herself",
-  "samples__text9": "She’ll arrange your samples and delivery. Hablamos español.",
+  "samples__text9": "She’ll arrange your order and delivery. Hablamos español.",
   "samples__text10": "Start cooking",
   "samples__text11": "Start with Victor’s Tortilla Soup: 1 tbsp in 1 cup of hot water.",
-  "samples__text12": "Request samples",
+  "samples__text12": "Place an order",
   "samples__text13": "New recipes now and then.",
   "samples__text14": "Recipes from the family kitchen, plus Chololoy® news. No spam.",
   "samples__text15": "Your email",
@@ -438,12 +438,12 @@
   "section__text4": "Orders & questions",
   "section__text5": "Taste it",
   "section__text6": "in your kitchen.",
-  "section__text7": "Samples, orders or a custom blend: Kristina answers every message herself. Hablamos español.",
+  "section__text7": "Orders or a custom blend: Kristina answers every message herself. Hablamos español.",
   "section__link8": "mailto:kristina@chololoy.net",
   "section__text9": "kristina@chololoy.net",
   "section__link10": "tel:5037037720",
   "section__text11": "(503) 703-7720",
-  "section__text12": "Request samples"
+  "section__text12": "Place an order"
  },
  "footer": {
   "footer__img1": "assets/logo-banner-700.webp",
@@ -480,7 +480,7 @@
   "footer__text32": "), licensed under",
   "footer__link33": "https://creativecommons.org/licenses/by/4.0/",
   "footer__text34": "CC BY 4.0",
-  "footer__text35": "Request samples",
+  "footer__text35": "Place an order",
   "footer__link36": "tel:+15037037720",
   "footer__text37": "Call"
  }
