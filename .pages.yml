@@ -826,13 +826,13 @@ content:
             label: "1 tbsp"
             type: string
           - name: great_on__text49
-            label: "Blended with the beans and water."
+            label: "Mixed with the beans and water."
             type: string
           - name: great_on__text50
             label: "See recipe →"
             type: string
           - name: great_on__text51
-            label: "1 tbsp. Blended with the beans and water."
+            label: "1 tbsp. Mixed with the beans and water."
             type: string
           - name: great_on__img52
             label: "Foto: assets/pair-pork-pan-415.webp"
@@ -1085,7 +1085,7 @@ content:
             label: "Talk to sales"
             type: string
       - name: "samples"
-        label: "Samples"
+        label: "Orders"
         type: object
         fields:
           - name: samples__img1
@@ -1186,10 +1186,10 @@ content:
             label: "03"
             type: string
           - name: faq__text12
-            label: "Can you make a custom blend?"
+            label: "(unused)"
             type: string
           - name: faq__text13
-            label: "For large accounts, yes — from small adjustments, …"
+            label: "(unused)"
             type: text
           - name: faq__text14
             label: "04"
@@ -1207,7 +1207,7 @@ content:
             label: "Can I buy it for home use?"
             type: string
           - name: faq__text19
-            label: "Smaller sizes for home use are available on reques…"
+            label: "Home sizes are coming soon. Stay tuned for when they're…"
             type: text
       - name: "section"
         label: "Section"
@@ -1232,7 +1232,7 @@ content:
             label: "in your kitchen."
             type: string
           - name: section__text7
-            label: "Orders or a custom blend: Kristina answers every message…"
+            label: "For orders, Kristina answers every message herself.…"
             type: text
           - name: section__link8
             label: "Link: mailto:kristina@chololoy.net"
@@ -2115,13 +2115,13 @@ content:
             label: "1 cda."
             type: string
           - name: great_on__text25
-            label: "Mezclado con la carne de las albóndigas."
+            label: "Incorporado a la carne de las albóndigas."
             type: string
           - name: great_on__text26
             label: "Ver receta →"
             type: string
           - name: great_on__text27
-            label: "1 cda. Mezclado con la carne de las albóndigas."
+            label: "1 cda. Incorporado a la carne de las albóndigas."
             type: string
           - name: great_on__img28
             label: "Foto: ../assets/pair-salmon-salad-540.webp"
@@ -2139,13 +2139,13 @@ content:
             label: "1 cda."
             type: string
           - name: great_on__text33
-            label: "Mezclado con mantequilla y untado al pescado."
+            label: "Incorporado a la mantequilla y untado al pescado."
             type: string
           - name: great_on__text34
             label: "Ver receta →"
             type: string
           - name: great_on__text35
-            label: "1 cda. Mezclado con mantequilla y untado al pescad…"
+            label: "1 cda. Incorporado a la mantequilla y untado al pescado."
             type: string
           - name: great_on__img36
             label: "Foto: ../assets/pair-chololoy-dip-535.webp"
@@ -2401,7 +2401,7 @@ content:
             label: "cocinas profesionales."
             type: string
           - name: wholesale__text4
-            label: "Se vende por caja, directo del productor. Mezclas …"
+            label: "Se vende por caja, directo del productor."
             type: text
           - name: wholesale__text5
             label: "12 × 1 lb"
@@ -2446,7 +2446,7 @@ content:
             label: "Habla con ventas"
             type: string
       - name: "samples"
-        label: "Samples"
+        label: "Pedidos"
         type: object
         fields:
           - name: samples__img1
@@ -2547,10 +2547,10 @@ content:
             label: "03"
             type: string
           - name: faq__text12
-            label: "¿Pueden hacer una mezcla especial?"
+            label: "(sin uso)"
             type: string
           - name: faq__text13
-            label: "Para clientes grandes, sí: desde pequeños ajustes,…"
+            label: "(sin uso)"
             type: text
           - name: faq__text14
             label: "04"
@@ -2568,7 +2568,7 @@ content:
             label: "¿Puedo comprarlo para usarlo en casa?"
             type: string
           - name: faq__text19
-            label: "Hay presentaciones más pequeñas para el hogar, baj…"
+            label: "Las presentaciones para casa llegan pronto. Espéralas…"
             type: text
       - name: "section"
         label: "Section"
@@ -2593,7 +2593,7 @@ content:
             label: "en tu cocina."
             type: string
           - name: section__text7
-            label: "Pedidos o una mezcla especial: Kristina responde cada…"
+            label: "Para pedidos, Kristina responde cada mensaje personalmente.…"
             type: text
           - name: section__link8
             label: "Link: mailto:kristina@chololoy.net"
