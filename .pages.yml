@@ -1209,6 +1209,91 @@ content:
           - name: faq__text19
             label: "Home sizes are coming soon. Stay tuned for when they're…"
             type: text
+      - name: "editorial"
+        label: "Edition (home cards)"
+        type: object
+        fields:
+          - name: editorial__text1
+            label: "The Chololoy® Edition"
+            type: string
+          - name: editorial__text2
+            label: "Family recipe since 1990"
+            type: string
+          - name: editorial__text3
+            label: "The seasoning"
+            type: string
+          - name: editorial__text4
+            label: "01 — Where it works"
+            type: string
+          - name: editorial__text5
+            label: "One spoonful."
+            type: string
+          - name: editorial__text6
+            label: "Every station on the line."
+            type: string
+          - name: editorial__text7
+            label: "Hover or tap a dish to see exactly how much Chololoy® goe…"
+            type: text
+          - name: editorial__text8
+            label: "See where it works"
+            type: string
+          - name: editorial__img1
+            label: "Foto: BBQ Ribs (cdn/shop/articles/bbq-ribs-hero__w1200.webp)"
+            type: image
+          - name: editorial__text9
+            label: "02 — For chefs & buyers"
+            type: string
+          - name: editorial__text10
+            label: "Built for"
+            type: string
+          - name: editorial__text11
+            label: "professional kitchens."
+            type: string
+          - name: editorial__text12
+            label: "Sold by the case, direct from the producer."
+            type: string
+          - name: editorial__text13
+            label: "For chefs & buyers"
+            type: string
+          - name: editorial__img2
+            label: "Foto: Victor en la cocina (assets/victor-story-poster-1100.webp)"
+            type: image
+          - name: editorial__text14
+            label: "03 — Recipes"
+            type: string
+          - name: editorial__text15
+            label: "Start here."
+            type: string
+          - name: editorial__text16
+            label: "Then make them your own."
+            type: string
+          - name: editorial__text17
+            label: "Every card shows exactly how much Chololoy® to use."
+            type: string
+          - name: editorial__text18
+            label: "All recipes"
+            type: string
+          - name: editorial__img3
+            label: "Foto: Homestyle Burger (cdn/shop/articles/homestyle-burger-hero__w1200.webp)"
+            type: image
+          - name: editorial__text19
+            label: "04 — Our story"
+            type: string
+          - name: editorial__text20
+            label: "Meet the family"
+            type: string
+          - name: editorial__text21
+            label: "behind Chololoy®."
+            type: string
+          - name: editorial__text22
+            label: "Great-grandma Nemesia García, “Mama Mecho,” from Tlaxcala…"
+            type: text
+          - name: editorial__text23
+            label: "Read the full story"
+            type: string
+          - name: editorial__img4
+            label: "Foto: Patrick y Kristina (assets/patrick-kristina-fair-1200.webp)"
+            type: image
       - name: "section"
         label: "Section"
         type: object
@@ -2570,6 +2655,91 @@ content:
           - name: faq__text19
             label: "Las presentaciones para casa llegan pronto. Espéralas…"
             type: text
+      - name: "editorial"
+        label: "Edición (home cards)"
+        type: object
+        fields:
+          - name: editorial__text1
+            label: "La Edición Chololoy®"
+            type: string
+          - name: editorial__text2
+            label: "Receta familiar desde 1990"
+            type: string
+          - name: editorial__text3
+            label: "El sazonador"
+            type: string
+          - name: editorial__text4
+            label: "01 — Dónde funciona"
+            type: string
+          - name: editorial__text5
+            label: "Una cucharada."
+            type: string
+          - name: editorial__text6
+            label: "Todas las estaciones de la línea."
+            type: string
+          - name: editorial__text7
+            label: "Pasa el cursor o toca un platillo para ver exactamente cu…"
+            type: text
+          - name: editorial__text8
+            label: "Ve dónde funciona"
+            type: string
+          - name: editorial__img1
+            label: "Foto: BBQ Ribs (../cdn/shop/articles/bbq-ribs-hero__w1200.webp)"
+            type: image
+          - name: editorial__text9
+            label: "02 — Para chefs y compradores"
+            type: string
+          - name: editorial__text10
+            label: "Hecho para"
+            type: string
+          - name: editorial__text11
+            label: "cocinas profesionales."
+            type: string
+          - name: editorial__text12
+            label: "Se vende por caja, directo del productor."
+            type: string
+          - name: editorial__text13
+            label: "Para chefs y compradores"
+            type: string
+          - name: editorial__img2
+            label: "Foto: Victor en la cocina (../assets/victor-story-poster-1100.webp)"
+            type: image
+          - name: editorial__text14
+            label: "03 — Recetas"
+            type: string
+          - name: editorial__text15
+            label: "Empieza aquí."
+            type: string
+          - name: editorial__text16
+            label: "Luego hazlas a tu manera."
+            type: string
+          - name: editorial__text17
+            label: "Cada tarjeta indica exactamente cuánto Chololoy® usar."
+            type: string
+          - name: editorial__text18
+            label: "Todas las recetas"
+            type: string
+          - name: editorial__img3
+            label: "Foto: Homestyle Burger (../cdn/shop/articles/homestyle-burger-hero__w1200.webp)"
+            type: image
+          - name: editorial__text19
+            label: "04 — Nuestra historia"
+            type: string
+          - name: editorial__text20
+            label: "Conoce a la familia"
+            type: string
+          - name: editorial__text21
+            label: "detrás de Chololoy®."
+            type: string
+          - name: editorial__text22
+            label: "Nuestra bisabuela Nemesia García, “Mamá Mecho”, originari…"
+            type: text
+          - name: editorial__text23
+            label: "Lee la historia completa"
+            type: string
+          - name: editorial__img4
+            label: "Foto: Patrick y Kristina (../assets/patrick-kristina-fair-1200.webp)"
+            type: image
       - name: "section"
         label: "Section"
         type: object
