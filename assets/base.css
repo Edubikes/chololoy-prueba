@@ -1770,3 +1770,16 @@ main>.shopify-section:has(.edition){content-visibility:visible;contain-intrinsic
   .masthead__l{font-size:12px;letter-spacing:.14em}
   .masthead__r{white-space:nowrap}
 }
+
+/* CTA just under hero; seasoning band closes the page */
+main>.shopify-section:has(.cta-final),
+main>.shopify-section:has(.product-band){content-visibility:visible;contain-intrinsic-size:auto 0;position:relative}
+.thread--from-cta{bottom:-28px;background:linear-gradient(180deg,var(--gold) 0 48%,var(--ink) 48% 100%)}
+.thread--from-cta::after{border-color:var(--ink)}
+.cta-final{padding-bottom:clamp(48px,5vw,70px)}
+.product-band__cta{display:inline-flex;margin-top:22px}
+.product-band--finale{padding-top:clamp(36px,4.4vw,64px);padding-bottom:clamp(44px,5vw,72px)}
+.product-band__note{display:block;width:fit-content;max-width:100%;border-radius:8px;line-height:1.45}
+@media (max-width:900px){
+  .product-band__cta{width:auto;max-width:100%}
+}
