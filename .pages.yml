@@ -79,7 +79,7 @@ content:
             label: "See how it’s made"
             type: string
           - name: cine__text8
-            label: "Cases of 12 × 1 lb · 5-case minimum · Hablamos esp…"
+            label: "Cases of 12 × 1 lb · 10-case minimum · Hablamos esp…"
             type: string
           - name: cine__text9
             label: "Victor’s Tortilla Soup · 1 tbsp + 1 cup hot water"
@@ -1049,10 +1049,10 @@ content:
             label: "bags per case · heat-sealed aluminum"
             type: string
           - name: wholesale__text7
-            label: "5-case"
+            label: "10-case"
             type: string
           - name: wholesale__text8
-            label: "minimum order (60 lb)"
+            label: "minimum order (120 lb)"
             type: string
           - name: wholesale__text9
             label: "≈52"
@@ -1363,7 +1363,7 @@ content:
             label: "12 × 1 lb bags per case"
             type: string
           - name: footer__text9
-            label: "Minimum order: 5 cases"
+            label: "Minimum order: 10 cases"
             type: string
           - name: footer__text10
             label: "4–6 weeks delivery"
@@ -1525,7 +1525,7 @@ content:
             label: "Mira cómo se prepara"
             type: string
           - name: cine__text8
-            label: "Cajas de 12 × 1 lb · Pedido mínimo de 5 cajas · At…"
+            label: "Cajas de 12 × 1 lb · Pedido mínimo de 10 cajas · At…"
             type: string
           - name: cine__text9
             label: "Sopa de Tortilla de Víctor · 1 cda. + 1 taza de ag…"
@@ -2495,10 +2495,10 @@ content:
             label: "bolsas por caja · aluminio sellado al calor"
             type: string
           - name: wholesale__text7
-            label: "5 cajas"
+            label: "10 cajas"
             type: string
           - name: wholesale__text8
-            label: "de pedido mínimo (60 lb)"
+            label: "de pedido mínimo (120 lb)"
             type: string
           - name: wholesale__text9
             label: "≈52"
@@ -2809,7 +2809,7 @@ content:
             label: "12 bolsas de 1 lb por caja"
             type: string
           - name: footer__text9
-            label: "Pedido mínimo: 5 cajas"
+            label: "Pedido mínimo: 10 cajas"
             type: string
           - name: footer__text10
             label: "Entrega en 4–6 semanas"

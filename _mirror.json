@@ -2,10 +2,8 @@
  "pages": {
   "/": "index.html",
   "/pages/contact": "pages/contact/index.html",
-  "/pages/data-sharing-opt-out": "pages/data-sharing-opt-out/index.html",
   "/pages/our-story": "pages/our-story/index.html",
   "/pages/wholesale": "pages/wholesale/index.html",
-  "/policies/privacy-policy": "policies/privacy-policy/index.html",
   "/blogs/recipes": "blogs/recipes/index.html",
   "/blogs/recipes/meatballs-in-tomato-sauce": "blogs/recipes/meatballs-in-tomato-sauce/index.html",
   "/blogs/recipes/salmon-salad": "blogs/recipes/salmon-salad/index.html",
