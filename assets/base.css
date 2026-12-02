@@ -1863,7 +1863,7 @@ main>.shopify-section:has(.product-band),
 }
 
 /* blend refinements */
-.hero-blend .cine__wrap{padding-bottom:clamp(48px,5vw,80px)}
+.hero-blend .cine__wrap{padding-bottom:clamp(28px,3vw,48px)}
 .hero-blend .cine__lede{margin-top:clamp(12px,1.4vw,18px)}
 .hero-blend .cine__ctas{margin-top:clamp(14px,1.8vw,22px)}
 .hero-blend .cta-final__inner{position:relative;z-index:6}
@@ -1875,7 +1875,7 @@ main>.shopify-section:has(.product-band),
   .hero-blend .cine__lede{font-size:clamp(16px,1.2vw,19px)}
 }
 @media (max-width:767px){
-  .hero-blend .cine__wrap{padding-top:62vw;padding-bottom:52px}
+  .hero-blend .cine__wrap{padding-top:62vw;padding-bottom:40px}
   .hero-blend .cine__lede{font-size:15.5px;margin-top:10px}
   .hero-blend .cine__ctas{margin-top:14px}
   .hero-blend__spill--b{left:auto;right:10%;top:-48px}
