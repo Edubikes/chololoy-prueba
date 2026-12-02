@@ -35,7 +35,7 @@
   }
 </style>
 <link href="../assets/base.css?v=p3g" media="all" rel="stylesheet" type="text/css"/>
-<script defer="defer" src="../assets/theme.js?v=mf2"></script><script type="application/ld+json">{
+<script defer="defer" src="../assets/theme.js?v=mf3"></script><script type="application/ld+json">{
  "@context": "https://schema.org",
  "@graph": [
   {
@@ -199,8 +199,8 @@
 <script defer="" src="../static-extras.js"></script>
 <script>(function(){var d=document,K='chololoy-video-lang-es';
 function lang(){try{return localStorage.getItem(K)||'es'}catch(e){return'es'}}
-function es(u){return u.replace(/\/videos\/(chololoy-[a-z-]+)-en-720\.mp4/,'/videos/$1-es-720.mp4')}
-function en(u){return u.replace(/\/videos\/(?:es\/)?(chololoy-[a-z-]+)-es-720\.mp4(?:\?v=m2)?/,'/videos/$1-en-720.mp4?v=m2')}
+function es(u){return u.replace(/\/videos\/(?:es\/)?(chololoy-[a-z-]+)-en-720\.mp4(?:\?v=[^"'&\s]*)?/,'/videos/es/$1-es-720.mp4?v=ios1')}
+function en(u){return u.replace(/\/videos\/(?:es\/)?(chololoy-[a-z-]+)-es-720\.mp4(?:\?v=[^"'&\s]*)?/,'/videos/$1-en-720.mp4?v=ios1')}
 function apply(l){var f=l==='es'?es:en;
  d.querySelectorAll('[data-full]').forEach(function(e){e.setAttribute('data-full',f(e.getAttribute('data-full')))});
  d.querySelectorAll('a[data-rv-open],a[data-recipe-video-play]').forEach(function(e){e.setAttribute('href',f(e.getAttribute('href')))});
