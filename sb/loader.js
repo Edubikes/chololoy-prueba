@@ -16,6 +16,19 @@ var key=CFG.key||null,IFRAME=!!CFG.iframe,STATS={texts:0,buttons:0,images:0,grou
 W.__chlSbStats=STATS;
 function log(){if(DEBUG&&W.console)console.log.apply(console,['[chl-sb]'].concat([].slice.call(arguments)))}
 function qsa(s,c){return [].slice.call((c||D).querySelectorAll(s))}
+/* ---- favicon: Chololoy chef instead of the HostGator gator.
+   Chrome keeps the icon it picked from the builder's original <head> even after document.open/write, so the chef icon is
+   (re)applied by DOM changes: now, and again from the rewritten page (see render) on load and a few times afterwards. ---- */
+var FAVSITE='https://edubikes.github.io/chololoy-prueba/';
+var FAVICON_JS='(function(){var S="'+FAVSITE+'",F=[["icon","image/png",S+"assets/favicon-48.png?v=1","48x48"],["icon","image/png",S+"assets/favicon-32.png?v=1","32x32"],["shortcut icon","image/x-icon",S+"favicon.ico?v=1",""],["apple-touch-icon","",S+"apple-touch-icon.png?v=1",""]];'+
+ 'function set(){try{var d=document,h=d.head;if(!h)return;var sel=\'link[rel~="icon"],link[rel*="apple-touch-icon"]\';'+
+ 'var all=[].slice.call(h.querySelectorAll(sel)),extra=all.filter(function(l){return !F.some(function(f){return l.getAttribute("href")===f[2]})});'+
+ 'var missing=F.filter(function(f){return !all.some(function(l){return l.getAttribute("href")===f[2]&&l.getAttribute("rel")===f[0]})});'+
+ 'if(!extra.length&&!missing.length)return;extra.forEach(function(l){l.parentNode.removeChild(l)});'+
+ 'missing.forEach(function(f){var l=d.createElement("link");l.setAttribute("rel",f[0]);if(f[1])l.setAttribute("type",f[1]);if(f[3])l.setAttribute("sizes",f[3]);l.setAttribute("href",f[2]);h.appendChild(l)})}catch(e){}}'+
+ 'set();document.addEventListener("DOMContentLoaded",set);window.addEventListener("load",set);[300,1200,3000,6000].forEach(function(t){setTimeout(set,t)});'+
+ 'try{new MutationObserver(set).observe(document.documentElement,{childList:true,subtree:true})}catch(e){}})();';
+function setFavicon(){try{(0,eval)(FAVICON_JS)}catch(e){}}
 function script(src,cb){var s=D.createElement('script');s.src=src;s.onload=cb;s.onerror=function(){bail('cannot load '+src)};D.head.appendChild(s)}
 function bail(m){log('bail:',m);STATS.error=m;H.classList.remove('chl-pre')}
 function setViewport(){
@@ -210,7 +223,7 @@ function render(P,nat){
     var site=BASE.replace(/sb\/?$/,'');
     var html='<!DOCTYPE html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">'+
       '<title>'+esc(title)+'</title>'+(desc?'<meta name="description" content="'+esc(desc)+'">':'')+
-      '<link rel="icon" href="'+site+'favicon.ico"><link rel="apple-touch-icon" href="'+site+'apple-touch-icon.png">'+
+      '<link rel="icon" type="image/png" sizes="48x48" href="'+site+'assets/favicon-48.png?v=1"><link rel="icon" type="image/png" sizes="32x32" href="'+site+'assets/favicon-32.png?v=1"><link rel="shortcut icon" href="'+site+'favicon.ico?v=1"><link rel="apple-touch-icon" href="'+site+'apple-touch-icon.png?v=1"><script>'+FAVICON_JS+'</'+'script>'+
       (IFRAME?'<base target="_top">':'')+
       '<style id="chl-css">'+P.css+'</style>'+
       '<script>window.__CHL_SB='+JSON.stringify(CFG).replace(/</g,'\\u003c')+';window.__chlSbStats='+JSON.stringify(STATS)+';</'+'script></head>'+
@@ -226,6 +239,7 @@ function render(P,nat){
 function start(){
   if(!D.body){return D.addEventListener('DOMContentLoaded',start)}
   setViewport();
+  setFavicon();
   H.classList.add('chl-pre');
   var P=null,nat=null;
   function go(){if(P&&nat)render(P,nat)}
