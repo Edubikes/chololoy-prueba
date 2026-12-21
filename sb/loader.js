@@ -188,19 +188,46 @@ function bind(root,nat,done){
       a.setAttribute('href',nb.href);a.removeAttribute('data-p');a.removeAttribute('data-h');
       if(nb.target)a.setAttribute('target',nb.target);STATS.buttons++;
     });
-    /* images: shared by EN and ES; replaced only if the photo is not the original upload (pixel size differs) */
-    G.images.forEach(function(ni,j){
-      var ts=find(S.en.concat(S.es),'img[data-sbi="'+g+':'+j+'"]');if(!ts.length||!ni.src)return;
-      pend++;var im=new Image();
-      im.onload=function(){
-        var w0=+ts[0].getAttribute('data-sbw')||0,h0=+ts[0].getAttribute('data-sbh')||0;
-        var same=w0&&Math.abs(im.naturalWidth-w0)<=2&&Math.abs(im.naturalHeight-h0)<=2;
-        if(!same){ts.forEach(function(t){swapImg(t,ni.src)});STATS.images++}
-        if(ni.alt)ts.forEach(function(t){if(!t.hasAttribute('aria-hidden')&&t.getAttribute('alt')!==ni.alt)t.setAttribute('alt',ni.alt)});
-        fin();
-      };
-      im.onerror=fin;im.src=ni.src;
-    });
+    /* images: shared by EN and ES; replaced only if the photo is not the original upload (pixel size differs).
+       The builder elements are read in visual order, which can differ from the design order (e.g. the dish photos on
+       Where it works), so each builder photo is matched to its slot by identity: its alt text, then its pixel size
+       (when that size belongs to exactly one slot). Only photos that match no slot keep the old positional pairing. */
+    (function(){
+      var slots=[];
+      find(S.en.concat(S.es),'img[data-sbi^="'+g+':"]').forEach(function(t){
+        var j=+t.getAttribute('data-sbi').split(':')[1];
+        (slots[j]=slots[j]||{j:j,ts:[]}).ts.push(t);
+      });
+      slots=slots.filter(Boolean);
+      if(!slots.length)return;
+      slots.forEach(function(s){var t=s.ts[0];s.w=+t.getAttribute('data-sbw')||0;s.h=+t.getAttribute('data-sbh')||0;s.alt=N(t.getAttribute('alt'))});
+      var nat=G.images.map(function(ni,j){return {ni:ni,j:j,slot:null,done:false}}).filter(function(n){return n.ni.src});
+      if(!nat.length)return;
+      function dims(n,s){return n.done&&s.w&&Math.abs(n.w-s.w)<=2&&Math.abs(n.h-s.h)<=2}
+      function assign(){
+        var free=slots.slice();
+        function take(n,s){n.slot=s;free.splice(free.indexOf(s),1)}
+        nat.forEach(function(n){var a=N(n.ni.alt);if(!a)return;var c=free.filter(function(s){return s.alt&&s.alt===a});if(c.length===1)take(n,c[0])});
+        nat.forEach(function(n){if(n.slot||!n.done)return;var c=free.filter(function(s){return dims(n,s)});if(c.length===1&&slots.filter(function(s){return dims(n,s)}).length===1)take(n,c[0])});
+        nat.forEach(function(n){if(n.slot)return;var c=free.filter(function(s){return s.j===n.j})[0]||free[0];if(c)take(n,c)});
+        nat.forEach(function(n){
+          if(!n.slot||!n.done)return;
+          var ts=n.slot.ts;
+          if(!dims(n,n.slot)){
+            ts.forEach(function(t){swapImg(t,n.ni.src)});STATS.images++;
+            /* alt only follows a replaced photo; the design keeps its own alt (ES alts are in Spanish) */
+            if(n.ni.alt)ts.forEach(function(t){if(!t.hasAttribute('aria-hidden')&&t.getAttribute('alt')!==n.ni.alt)t.setAttribute('alt',n.ni.alt)});
+          }
+        });
+      }
+      var left=nat.length;
+      nat.forEach(function(n){
+        pend++;var im=new Image();
+        im.onload=function(){n.done=true;n.w=im.naturalWidth;n.h=im.naturalHeight;if(--left===0)assign();fin()};
+        im.onerror=function(){if(--left===0)assign();fin()};
+        im.src=n.ni.src;
+      });
+    })();
   });
   fin();
 }
