@@ -6,7 +6,7 @@
   "head__text4": "· Atendemos en español e inglés"
  },
  "site-header": {
-  "site_header__img1": "../assets/logo-banner-700.webp",
+  "site_header__img1": "../assets/logo-banner-700.webp?v=wbg1",
   "site_header__text2": "Chololoy®",
   "site_header__text3": "Recetas",
   "site_header__text4": "Nuestra historia",
@@ -475,7 +475,7 @@
   "section__text12": "Haz tu pedido"
  },
  "footer": {
-  "footer__img1": "../assets/logo-banner-700.webp",
+  "footer__img1": "../assets/logo-banner-700.webp?v=wbg1",
   "footer__text2": "Chololoy®",
   "footer__text3": "Una receta familiar de Tlaxcala, en cocinas de restaurantes de EE. UU. desde 1990.",
   "footer__text4": "Explora",
