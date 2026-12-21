@@ -6,7 +6,7 @@
   "head__text4": "· Hablamos español"
  },
  "site-header": {
-  "site_header__img1": "assets/logo-banner-700.webp?v=wbg1",
+  "site_header__img1": "assets/logo-banner-700.webp?v=tr2",
   "site_header__text2": "Chololoy",
   "site_header__text3": "Recipes",
   "site_header__text4": "Our story",
@@ -85,7 +85,7 @@
   "family_story__text4": "1",
   "family_story__text5": "/ 3",
   "family_story__text6": "Swipe to follow the story.",
-  "family_story__img7": "assets/logo-chef-640.webp",
+  "family_story__img7": "assets/logo-chef-640.webp?v=wbg1",
   "family_story__text8": "Chololoy® Original Seasoning",
   "family_story__text9": "01",
   "family_story__text10": "From Mama Mecho",
@@ -389,7 +389,7 @@
   "wholesale__text18": "Talk to sales"
  },
  "samples": {
-  "samples__img1": "assets/logo-chef-640.webp",
+  "samples__img1": "assets/logo-chef-640.webp?v=wbg1",
   "samples__text2": "For chefs & buyers",
   "samples__text3": "Try it in",
   "samples__text4": "your kitchen first.",
@@ -475,7 +475,7 @@
   "section__text12": "Place an order"
  },
  "footer": {
-  "footer__img1": "assets/logo-banner-700.webp?v=wbg1",
+  "footer__img1": "assets/logo-banner-700.webp?v=tr2",
   "footer__text2": "Chololoy",
   "footer__text3": "A family recipe from Tlaxcala, in restaurant kitchens across the U.S. since 1990.",
   "footer__text4": "Explore",
