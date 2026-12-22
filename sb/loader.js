@@ -209,7 +209,10 @@ function bind(root,nat,done){
         function take(n,s){n.slot=s;free.splice(free.indexOf(s),1)}
         nat.forEach(function(n){var a=N(n.ni.alt);if(!a)return;var c=free.filter(function(s){return s.alt&&s.alt===a});if(c.length===1)take(n,c[0])});
         nat.forEach(function(n){if(n.slot||!n.done)return;var c=free.filter(function(s){return dims(n,s)});if(c.length===1&&slots.filter(function(s){return dims(n,s)}).length===1)take(n,c[0])});
-        nat.forEach(function(n){if(n.slot)return;var c=free.filter(function(s){return s.j===n.j})[0]||free[0];if(c)take(n,c)});
+        /* positional fallback only among the slots that existed before (indices below the number of builder photos in the group):
+           slots added later (e.g. the 12 extra dish cards on Where it works, indices 8-19) have no builder photo, so a builder
+           photo that matched nothing must never be dropped onto them */
+        nat.forEach(function(n){if(n.slot)return;var pool=free.filter(function(s){return s.j<nat.length});var c=pool.filter(function(s){return s.j===n.j})[0]||pool[0];if(c)take(n,c)});
         nat.forEach(function(n){
           if(!n.slot||!n.done)return;
           var ts=n.slot.ts;
